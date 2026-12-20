@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.shatangju.play.ridge",
+    "restype": "quick_app",
+    "name": "越野机车",
+    "description": "游戏免费。首次游玩需要同名安卓手机伴侣解锁，完成后可离线游玩。作者可能通过网盘下载获得佣金，用于维护和更新游戏。\n\n眼前是连续两个跳台，发动机已经发烫。松手降温，还是抢上坡顶，一口气飞过泥坑？\n\n按住提速，贴地上下划换道，离地后横拖调车头。落地时车身顺着坡面，就能带着速度直冲下一段。选对车道穿过冷却带，往往比从头到尾拧紧油门更快。\n\n十二条山脊赛道各有金牌时间。想试试自己的路线，还可以亲手把跳台、泥坑和冷却带拼成一条路，保存后刷新个人纪录。\n\n首次解锁时，请保持小米运动健康在后台连接设备，打开腕上游戏和同名手机伴侣。允许通信权限后点「解锁游戏」。没有弹出授权窗口时，请点「申请权限」重试。",
+    "preview": [
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png",
+      "media/5.png",
+      "media/6.png",
+      "media/7.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "越野机车 安卓同步器下载（请先转存）",
+      "url": "https://pan.quark.cn/s/047fd6f9c21f",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-RedmiWatch5-eSIM-6-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmrw5xring": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-RedmiWatch5-eSIM-6-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmrw6": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-RedmiWatch5-eSIM-6-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb10": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9-10-11-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb10nfc": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9-10-11-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9Pro-10Pro-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9-10-11-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb11nfc": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9-10-11-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb9": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9-10-11-1.0.3.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/越野机车-手环9Pro-10Pro-1.0.3.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
